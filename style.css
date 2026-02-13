@@ -170,7 +170,7 @@ body {
 }
 
 /* ========== Responsive - Desktop ========== */
-@media (min-width: 768px) {
+@media (min-width: 48em) {  /* 768px */
   .product-card {
     grid-template-columns: 1fr 1fr;
     max-width: 600px;
@@ -195,8 +195,20 @@ body {
   }
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 64em) {  /* 1024px */
   .container {
     max-width: 600px;
+  }
+}
+
+/* ========== Accessibility: Reduce Motion ========== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }
